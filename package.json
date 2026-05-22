@@ -4,15 +4,12 @@
   "main": "index.js",
   "type": "module",
   "scripts": {
-    "docker:reset": "rimraf dist && npx tsc && docker compose down -v && docker compose up --build",
-    "docker": "rimraf dist && npx tsc && docker compose up --build",
     "build": "rimraf dist && npx tsc",
     "start": "node dist/index.js",
     "dev": "npx tsc -w & nodemon dist/index.js",
     "zip": "zip -r ../../app.zip dist package.json package-lock.json",
     "test": "docker exec stakr_backend npx jest --runInBand",
-    "token": "npm run test -- -t \"token\" && docker exec stakr_backend cat ./token.txt | pbcopy && echo 'Token copied'",
-    "seed": "docker exec -it stakr_backend npx tsx src/scripts/seed.ts"
+    "token": "npm run test -- -t \"token\" && docker exec stakr_backend cat ./token.txt | pbcopy && echo 'Token copied'"
   },
   "author": "",
   "license": "ISC",

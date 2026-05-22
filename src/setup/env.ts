@@ -32,8 +32,4 @@ export const env = {
 
   CLERK_SECRET_KEY: getEnv("CLERK_SECRET_KEY"),
   CLERK_WEBHOOK_SECRET: getEnv("CLERK_WEBHOOK_SECRET"),
-
-  MASSIVE_API_KEY: getEnv("MASSIVE_API_KEY"),
-
-  OPENAI_API_KEY: getEnv("OPENAI_API_KEY"),
 } as const;
